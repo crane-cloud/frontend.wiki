@@ -1,6 +1,4 @@
-# Welcome to our first frontend wiki!
-
-In our first wiki we shall look at how to use `every()` and `some()` in JavaScript.
+# `some()` and `every()` JavaScript Array functions
 
 These help you test if something is true for every element or some elements of an array.
 
